@@ -6,6 +6,9 @@
 
 # Obsidian Notes CLI
 
+> [!WARNING]
+> **Abandoned.** obsidian-notes-cli is replaced by **[obsidian-notes-rust](https://github.com/jeffersongoncalves/obsidian-notes-rust)**: the same `obsidian-notes` command as one native binary, no PHP needed, with the same commands, options, `.claude-notes.json` and saved default vault. Install it with `scoop bucket add obsidian-notes-rust https://github.com/jeffersongoncalves/obsidian-notes-rust` then `scoop install obsidian-notes-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/obsidian-notes-rust/releases). Run `composer global remove jeffersongoncalves/obsidian-notes-cli` first so the two `obsidian-notes` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 <p align="center">
